@@ -1,0 +1,16 @@
+
+parser_app
+
+# object files
+*.o
+*.obj
+
+# Python / pytest junk
+__pycache__/
+*.pyc
+.venv/
+
+# IDE/editor junk
+.vscode/
+.idea/
+.DS_Store
